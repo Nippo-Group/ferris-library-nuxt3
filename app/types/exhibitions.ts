@@ -16,5 +16,5 @@ export type Exhibition = {
   eyecatch?: MicroCMSImage
   placeToExhibit?: PlaceToExhibit
   content?: string
-  category: (MicroCMSListContent & string) | null
+  category: (MicroCMSListContent & { name: string }) | null
 }
