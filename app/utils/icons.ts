@@ -42,7 +42,7 @@ import {
   mdiTrain,
   mdiTranslate,
 } from '@mdi/js'
-import type { File } from '@/types/file'
+import type { FileType } from '@/types/file'
 
 export const iconMap = {
   alert: mdiAlertCircleOutline,
@@ -103,6 +103,12 @@ export const openShutIcon = (flag: boolean) => {
 /**
  * ファイルタイプアイコン
  */
-export const getFileIcon = (type: File) => {
-  return iconMap[type]
+const fileIconMap: Record<FileType, string> = {
+  Other: iconMap.doc,
+  Excel: iconMap.excel,
+  PDF: iconMap.pdf,
+  Word: iconMap.word,
+} as const
+export const getFileIcon = (type: FileType) => {
+  return fileIconMap[type]
 }
