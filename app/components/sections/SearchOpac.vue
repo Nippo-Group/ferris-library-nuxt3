@@ -31,7 +31,7 @@ const itemsMap = {
 
 const { langState } = useLanguage()
 
-const contents = itemsMap[langState.value]
+const contents = computed(() => itemsMap[langState.value])
 
 const rules = ref({
   required: (value: string) => !!value || 'Field is required',
