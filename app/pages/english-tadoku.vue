@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useConfirmDL } from '@/composables/common/useConfirmDL'
-import { iconMap } from '@/utils/icons'
+import { getIcon } from '@/utils/icons'
 
 import imgTadokuEBSCO from '~/assets/images/english-tadoku/tadoku-EBSCO.jpg'
 import imgTadokuGVRL from '~/assets/images/english-tadoku/tadoku-GVRL.jpg'
@@ -89,7 +89,7 @@ const { show } = useConfirmDL()
                   >
                     アクセスガイド
                     <VIcon
-                      :icon="iconMap['pdf']"
+                      :icon="getIcon('pdf')"
                       end
                     />
                   </VBtn>
@@ -160,15 +160,15 @@ const { show } = useConfirmDL()
                 </VCardText>
                 <VList density="compact">
                   <VListItem>
-                    <VIcon :icon="iconMap['circle']" />
+                    <VIcon :icon="getIcon('circle')" />
                     Page Turners 50巻
                   </VListItem>
                   <VListItem>
-                    <VIcon :icon="iconMap['circle']" />
+                    <VIcon :icon="getIcon('circle')" />
                     Foundations Reading Library 42巻
                   </VListItem>
                   <VListItem>
-                    <VIcon :icon="iconMap['circle']" />
+                    <VIcon :icon="getIcon('circle')" />
                     e-future graded comic readers 54冊
                   </VListItem>
                 </VList>
@@ -208,7 +208,7 @@ const { show } = useConfirmDL()
                   >
                     「レベル別」アクセスガイド
                     <VIcon
-                      :icon="iconMap['pdf']"
+                      :icon="getIcon('pdf')"
                       end
                     />
                   </VBtn>
@@ -260,7 +260,7 @@ const { show } = useConfirmDL()
                   >
                     読書記録シート
                     <VIcon
-                      :icon="iconMap['pdf']"
+                      :icon="getIcon('pdf')"
                       end
                     />
                   </VBtn>

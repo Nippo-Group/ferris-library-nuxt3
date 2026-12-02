@@ -89,7 +89,17 @@ export const iconMap = {
   word: mdiFileWordOutline,
 } as const
 
+// IconMapのキー
 export type IconKey = keyof typeof iconMap
+
+/**
+ * アイコンを取得するための関数
+ * @param {IconKey} key iconMapのキー
+ * @returns Icon
+ */
+export const getIcon = (key: IconKey) => {
+  return iconMap[key]
+}
 
 /**
  * 開閉アイコン

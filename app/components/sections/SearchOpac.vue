@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useLanguage } from '@/composables/common/useLanguage'
-import { iconMap } from '@/utils/icons'
+import { getIcon } from '@/utils/icons'
 
 const tab = ref(null)
 const qSearchWord = ref('')
@@ -41,7 +41,7 @@ const rules = ref({
 <template>
   <div class="text-center text-md-left text-h5 mb-2 text-grey-darken-2">
     <VIcon
-      :icon="iconMap['shelves']"
+      :icon="getIcon('shelves')"
       start
     /> {{ contents.title }}
   </div>
@@ -105,15 +105,15 @@ const rules = ref({
                 type="text"
                 variant="outlined"
                 density="compact"
-                :prepend-inner-icon="iconMap['magnify']"
-                :append-inner-icon="iconMap['openInNew']"
+                :prepend-inner-icon="getIcon('magnify')"
+                :append-inner-icon="getIcon('openInNew')"
                 clearable
                 maxlength="128"
               >
                 <template #append>
                   <VBtn
                     type="submit"
-                    :icon="iconMap['send']"
+                    :icon="getIcon('send')"
                     variant="text"
                   />
                 </template>

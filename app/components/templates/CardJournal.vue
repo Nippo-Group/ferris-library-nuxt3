@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { JournalItem } from '@/types/journal'
 import { useConfirmDL } from '@/composables/common/useConfirmDL'
-import { iconMap } from '@/utils/icons'
+import { getFileIcon } from '@/utils/icons'
 
 defineProps<JournalItem>()
 
@@ -62,7 +62,7 @@ const { show } = useConfirmDL()
                   {{ link.name }}
 
                   <VIcon
-                    :icon="iconMap[link.type]"
+                    :icon="getFileIcon(link.type)"
                     dark
                     end
                   />
