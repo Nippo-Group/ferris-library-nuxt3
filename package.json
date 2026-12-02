@@ -15,10 +15,10 @@
     "clean": "rm -rf .nuxt .output",
     "analyze": "nuxt build --analyze"
   },
-    "volta": {
-    "node": "24.19.0"
+  "volta": {
+    "node": "26.13.1"
   },
-  "packageManager": "pnpm@10.33.1",
+  "packageManager": "pnpm@12.25.1",
   "dependencies": {
     "@mdi/font": "^7.4.47",
     "@tato30/vue-pdf": "^2.1.0",
