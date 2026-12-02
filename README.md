@@ -75,9 +75,10 @@ pnpm generate
 
 ### プレビュー
 
-ローカルでプロダクションビルドをプレビューします。
+`pnpm generate` で生成した静的サイトをローカルでプレビューします。先に静的サイト生成を実行してください。
 
 ```bash
+pnpm generate
 pnpm preview
 ```
 
