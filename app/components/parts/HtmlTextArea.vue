@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { converterMarkdown } from '@/utils'
+import { converterMarkdown } from '@/utils/converts'
 
 defineProps<{
   data?: string

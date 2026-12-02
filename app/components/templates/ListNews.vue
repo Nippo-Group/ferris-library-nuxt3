@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { News } from '@/types/news'
-import { isFuture } from '@/utils'
+import { isFuture } from '@/utils/dates'
 
 defineProps<{
   contentsList: News[] | undefined

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { useLanguage } from '@/composables/common/'
+import { useLanguage } from '@/composables/common/useLanguage'
 import { globalNavigation } from '@/contents/globalNavigation'
 
 useLanguage().setLang('ja')

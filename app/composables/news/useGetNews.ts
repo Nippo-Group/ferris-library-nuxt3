@@ -1,5 +1,5 @@
 import type { News } from '@/types/news'
-import { isFuture } from '@/utils'
+import { isFuture } from '@/utils/dates'
 
 export type Queries = {
   orders?: string

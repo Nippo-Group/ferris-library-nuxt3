@@ -3,8 +3,8 @@
  * PDFファイルを小さくプレビューするためのコンポーネント
  */
 import { ref } from 'vue'
-import { useConfirmDL } from '@/composables/common/'
-import { iconMap } from '@/utils'
+import { useConfirmDL } from '@/composables/common/useConfirmDL'
+import { iconMap } from '@/utils/icons'
 
 type Props = {
   src: string

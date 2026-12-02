@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { useStepper } from '@/composables/common/'
+import { useStepper } from '@/composables/common/useStepper'
 import { itemsEng } from '@/contents/information-search'
 
 const title = 'Information search'

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { JournalItem } from '@/types/journal'
-import { useConfirmDL } from '@/composables/common/'
-import { iconMap } from '@/utils'
+import { useConfirmDL } from '@/composables/common/useConfirmDL'
+import { iconMap } from '@/utils/icons'
 
 defineProps<JournalItem>()
 

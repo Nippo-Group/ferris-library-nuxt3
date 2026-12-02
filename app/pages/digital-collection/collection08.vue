@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import json from '@/assets/json/digital-collection/collection08.json'
-import { useConfirmDL } from '@/composables/common/'
-import { iconMap } from '@/utils'
+import { useConfirmDL } from '@/composables/common/useConfirmDL'
+import { iconMap } from '@/utils/icons'
 
 const { show } = useConfirmDL()
 

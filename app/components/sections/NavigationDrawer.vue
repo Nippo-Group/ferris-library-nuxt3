@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { useNavigationDrawer } from '@/composables/layout/useNavigationDrawer'
-import type { IconKey } from '@/utils'
-import { iconMap } from '@/utils'
+import type { IconKey } from '@/utils/icons'
+import { iconMap } from '@/utils/icons'
 
 const { visible } = useNavigationDrawer()
 

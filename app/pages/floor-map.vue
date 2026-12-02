@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { useSelected } from '@/composables/common/'
-import { iconMap } from '@/utils'
+import { useSelected } from '@/composables/common/useSelected'
+import { iconMap } from '@/utils/icons'
 
 const title = 'フロアマップ'
 const description = '緑園本館・山手分室のフロアマップ、緑園本館の「今どこマップ」です'

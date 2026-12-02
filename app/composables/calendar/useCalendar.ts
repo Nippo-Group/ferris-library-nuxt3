@@ -1,7 +1,7 @@
 import { computed, ref } from 'vue'
 import type { Location } from '@/types/location'
 import type { CalendarEvent, ExternalCalendarEvent, OpeningHours } from '@/types/calendar'
-import { useLanguage } from '@/composables/common/'
+import { useLanguage } from '@/composables/common/useLanguage'
 import jsonRyokuen from '@/assets/json/calendar-ryokuen.json'
 import jsonYamate from '@/assets/json/calendar-yamate.json'
 import jsonCommon from '@/assets/json/calendar-common.json'

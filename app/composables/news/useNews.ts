@@ -1,9 +1,9 @@
 import type { News } from '@/types/news'
 import type { Queries } from '@/composables/news/useGetNews'
 
-import { useDisplayMode } from '@/composables/common'
+import { useDisplayMode } from '@/composables/common/useDisplayMode'
 import { useGetNews } from '@/composables/news/useGetNews'
-import { getFiscalYear } from '@/utils'
+import { getFiscalYear } from '@/utils/dates'
 
 export const useNews = (queries: Queries) => {
   // ニュースリストを取得

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { useNews } from '@/composables/news/useNews'
 import { pickOut } from '@/contents/index'
-import { iconMap } from '@/utils'
+import { iconMap } from '@/utils/icons'
 
 // ニュースリストを取得
 const { newsList } = useNews({ limit: 6, orders: '-date' })

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { useElementSize } from '@/composables/common'
+import { useElementSize } from '@/composables/common/useElementSize'
 
 export type Item = {
   label: string

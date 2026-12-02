@@ -1,4 +1,4 @@
-import { useDayjs } from '@/composables/common'
+import { useDayjs } from '@/composables/common/useDayjs'
 import type { Dayjs } from 'dayjs'
 
 const dayjs = useDayjs()

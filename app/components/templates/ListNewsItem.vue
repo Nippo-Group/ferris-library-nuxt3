@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import type { News } from '@/types/news'
-import { dateFormat, iconMap } from '@/utils'
-import { useVisible } from '@/composables/common'
+import { dateFormat } from '@/utils/formats'
+import { iconMap } from '@/utils/icons'
+import { useVisible } from '@/composables/common/useVisible'
 
 defineProps<{
   contents: News

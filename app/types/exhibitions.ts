@@ -1,5 +1,4 @@
 import type { MicroCMSImage, MicroCMSListContent } from 'microcms-js-sdk'
-import type { Category } from '@/types/category'
 
 type PlaceToExhibit = {
   fieldId: string
@@ -17,5 +16,5 @@ export type Exhibition = {
   eyecatch?: MicroCMSImage
   placeToExhibit?: PlaceToExhibit
   content?: string
-  category: (MicroCMSListContent & Category) | null
+  category: (MicroCMSListContent & string) | null
 }

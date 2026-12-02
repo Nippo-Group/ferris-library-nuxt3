@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { useLanguage } from '@/composables/common/'
-import { iconMap } from '@/utils'
+import { useLanguage } from '@/composables/common/useLanguage'
+import { iconMap } from '@/utils/icons'
 
 const tab = ref(null)
 const qSearchWord = ref('')

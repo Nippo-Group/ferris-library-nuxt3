@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import type { News } from '@/types/news'
-import { usePagination, useSelectionYear } from '@/composables/common/'
+import { usePagination } from '@/composables/common/usePagination'
+import { useSelectionYear } from '@/composables/common/useSelectionYear'
 import { useNews } from '@/composables/news/useNews'
-import { getFiscalYear } from '@/utils'
+import { getFiscalYear } from '@/utils/dates'
 
 const title = 'News'
 useSeoMeta({ title, description: '図書館のニュース一覧です。' })

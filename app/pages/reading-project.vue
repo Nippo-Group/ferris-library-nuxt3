@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { useNews } from '@/composables/news/useNews'
-import { useConfirmDL } from '@/composables/common/'
-import { iconMap } from '@/utils'
+import { useConfirmDL } from '@/composables/common/useConfirmDL'
+import { iconMap } from '@/utils/icons'
 import titleImage from '@/assets/images/reading-project/reading-project-title.png'
 
 const title = '読書運動プロジェクト'

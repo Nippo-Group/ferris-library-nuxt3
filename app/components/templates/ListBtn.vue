@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { iconMap } from '@/utils'
+import { iconMap } from '@/utils/icons'
 
 type List = {
   name?: string

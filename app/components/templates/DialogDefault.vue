@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { useVisible } from '@/composables/common'
+import { useVisible } from '@/composables/common/useVisible'
 
 defineProps<{
   title: string

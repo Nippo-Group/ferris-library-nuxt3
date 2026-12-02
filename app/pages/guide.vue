@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { useSelected } from '@/composables/common/'
+import { useSelected } from '@/composables/common/useSelected'
 import type { File } from '@/types/file'
 
 const title = '図書館利用案内'

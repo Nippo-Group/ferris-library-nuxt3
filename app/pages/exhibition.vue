@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import type { Exhibition } from '@/types/exhibitions'
-import { useSelectionYear } from '@/composables/common'
+import { useSelectionYear } from '@/composables/common/useSelectionYear'
 import { useExhibitions } from '@/composables/exhibition/useExhibitions'
-import { getFiscalYear, iconMap } from '@/utils'
+import { getFiscalYear } from '@/utils/dates'
+import { iconMap } from '@/utils/icons'
 
 const title = '企画展示'
 useSeoMeta({

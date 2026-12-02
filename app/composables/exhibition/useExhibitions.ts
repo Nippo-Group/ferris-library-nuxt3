@@ -2,7 +2,7 @@ import type { Exhibition } from '@/types/exhibitions'
 import type { Queries } from '@/composables/exhibition/useGetExhibitions'
 
 import { useGetExhibitions } from '@/composables/exhibition/useGetExhibitions'
-import { getFiscalYear } from '@/utils'
+import { getFiscalYear } from '@/utils/dates'
 
 export const useExhibitions = (queries: Queries) => {
   const { contents, error } = useGetExhibitions(queries)

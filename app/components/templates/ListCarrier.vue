@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { Img } from '@/components/templates/DialogImg.vue'
-import { iconMap } from '@/utils'
+import { iconMap } from '@/utils/icons'
 
 export type Link = {
   name: string

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { Exhibition } from '@/types/exhibitions'
-import { dateFormat } from '@/utils'
+import { dateFormat } from '@/utils/formats'
 
 defineProps<{
   item: Exhibition

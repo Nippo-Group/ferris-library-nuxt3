@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { items, note } from '@/contents/consortium'
-import { iconMap } from '@/utils'
+import { iconMap } from '@/utils/icons'
 
 const title = '横浜市内大学図書館コンソーシアム'
 const description

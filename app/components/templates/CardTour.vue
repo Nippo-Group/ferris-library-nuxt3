@@ -1,6 +1,7 @@
 <script setup lang="ts">
-import { useLanguage, useVisible } from '@/composables/common'
-import { openShutIcon } from '@/utils'
+import { useLanguage } from '@/composables/common/useLanguage'
+import { useVisible } from '@/composables/common/useVisible'
+import { openShutIcon } from '@/utils/icons'
 
 type Content = {
   subtitle: string

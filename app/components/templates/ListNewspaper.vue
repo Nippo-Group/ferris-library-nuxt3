@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { Newspaper } from '@/types/newspaper'
-import { iconMap } from '@/utils'
+import { iconMap } from '@/utils/icons'
 
 defineProps<{
   items: Newspaper[]

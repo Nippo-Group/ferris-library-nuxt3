@@ -42,7 +42,7 @@ import {
   mdiTrain,
   mdiTranslate,
 } from '@mdi/js'
-import type { File } from '@/types'
+import type { File } from '@/types/file'
 
 export const iconMap = {
   alert: mdiAlertCircleOutline,

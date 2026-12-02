@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { itemsEng } from '@/contents/reference'
-import { iconMap } from '@/utils'
+import { iconMap } from '@/utils/icons'
 
 const title = 'Reference Service'
 useSeoMeta({

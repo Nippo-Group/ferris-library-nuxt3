@@ -1,6 +1,6 @@
 import type { Exhibition } from '@/types/exhibitions'
-import { useDisplayMode } from '@/composables/common'
-import { isFuture } from '@/utils'
+import { useDisplayMode } from '@/composables/common/useDisplayMode'
+import { isFuture } from '@/utils/dates'
 
 export type Queries = {
   orders?: string

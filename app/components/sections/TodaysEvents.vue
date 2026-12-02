@@ -3,7 +3,7 @@ import ryokuen from '@/assets/json/calendar-ryokuen.json'
 import yamate from '@/assets/json/calendar-yamate.json'
 import common from '@/assets/json/calendar-common.json'
 import type { ExternalCalendarEvent } from '@/types/calendar'
-import { useDayjs } from '@/composables/common'
+import { useDayjs } from '@/composables/common/useDayjs'
 
 const title = '本日の開館時間'
 

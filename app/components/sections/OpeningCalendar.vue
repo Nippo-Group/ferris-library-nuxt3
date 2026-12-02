@@ -1,9 +1,10 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 
-import { iconMap } from '@/utils'
+import { iconMap } from '@/utils/icons'
 import { useCalendar } from '@/composables/calendar/useCalendar'
-import type { LocationRecord, LangRecord } from '@/types'
+import type { LangRecord } from '@/types/lang'
+import type { LocationRecord } from '@/types/location'
 import type { CalendarDisplayEvent } from '@/composables/calendar/useCalendar'
 
 /*

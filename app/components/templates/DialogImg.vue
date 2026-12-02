@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { useVisible } from '@/composables/common'
-import { iconMap } from '@/utils'
+import { useVisible } from '@/composables/common/useVisible'
+import { iconMap } from '@/utils/icons'
 
 export type Img = {
   src: string

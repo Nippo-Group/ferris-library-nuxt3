@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import type { Items } from '@/contents/visitor'
 import { items, itemsContents, aboutCopy } from '@/contents/visitor'
-import { useSelected } from '@/composables/common/'
-import { converterMarkdown } from '@/utils'
+import { useSelected } from '@/composables/common/useSelected'
+import { converterMarkdown } from '@/utils/converts'
 
 const title = '学外の方へ'
 useSeoMeta({

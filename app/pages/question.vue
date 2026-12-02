@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { faqList } from '@/contents/question'
-import { useMultiSelected } from '@/composables/common/'
-import { iconMap } from '@/utils'
+import { useMultiSelected } from '@/composables/common/useMultiSelected'
+import { iconMap } from '@/utils/icons'
 
 const title = 'よくある質問 Q&A'
 useSeoMeta({

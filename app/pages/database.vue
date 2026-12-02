@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { useVisible } from '@/composables/common'
+import { useVisible } from '@/composables/common/useVisible'
 import { useEbookList } from '@/composables/ebooks/useEbookList'
 import { optionsCategory, optionsLanguage, toolbarText } from '@/contents/database'
-import { iconMap } from '@/utils'
+import { iconMap } from '@/utils/icons'
 
 const title = 'データベース・電子ブック'
 useSeoMeta({
