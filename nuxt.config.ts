@@ -3,13 +3,6 @@ import vuetify, { transformAssetUrls } from 'vite-plugin-vuetify'
 export default defineNuxtConfig({
 
   modules: [
-    (_options, nuxt) => {
-      nuxt.hooks.hook('vite:extendConfig', (config) => {
-        if (config.plugins) {
-          config.plugins.push(vuetify({ autoImport: true }))
-        }
-      })
-    },
     'nuxt-microcms-module',
     '@nuxt/eslint',
   ],
@@ -50,7 +43,9 @@ export default defineNuxtConfig({
   },
   hooks: {
     'vite:extendConfig': (config) => {
-      config.plugins!.push(vuetify())
+      if (config.plugins) {
+        config.plugins.push(vuetify({ autoImport: true }))
+      }
     },
   },
   eslint: {
