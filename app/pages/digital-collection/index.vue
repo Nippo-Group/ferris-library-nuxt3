@@ -45,7 +45,7 @@ useSeoMeta({
                   item.kind
                 }}
               </VCardSubtitle>
-              <VCardTitle class="text-h5 mb-1 wrap-text pl-0">
+              <VCardTitle class="mb-1 wrap-text pl-0">
                 {{
                   item.title
                 }}

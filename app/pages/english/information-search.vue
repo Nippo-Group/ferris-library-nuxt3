@@ -36,9 +36,9 @@ const { active, next, prev } = useStepper(3)
                 >
                   {{ item.step }}
                 </VAvatar>
-                <p class="text-h6">
+                <PartsTitleLv2>
                   {{ item.subTitle }}
-                </p>
+                </PartsTitleLv2>
               </div>
             </VExpansionPanelTitle>
             <VExpansionPanelText>

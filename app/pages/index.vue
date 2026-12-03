@@ -81,7 +81,7 @@ const { newsList } = useNews({ limit: 6, orders: '-date' })
           />
           News
         </PartsTitleLv2Index>
-        <templates-list-news :contents-list="newsList" />
+        <TemplatesListNews :contents-list="newsList" />
         <div class="text-center mt-5">
           <PartsBtnInside
             link="ニュース一覧へ"

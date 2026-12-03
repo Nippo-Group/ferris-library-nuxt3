@@ -16,7 +16,7 @@ defineProps<{
     >
       <VCardTitle
         tag="h1"
-        class="v-heading text-h5 text-sm-h4 page-title pt-8 mb-4"
+        class="v-heading text-sm-h4 page-title pt-8 mb-4"
       >
         <template
           v-for="(text, index) in title"

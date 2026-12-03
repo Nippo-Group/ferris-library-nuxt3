@@ -39,9 +39,7 @@ const accessIcon = (type: string): string | undefined => {
       cover
     >
       <VCardTitle class="text-white">
-        <div class="text-h5">
-          {{ props.name }}
-        </div>
+        {{ props.name }}
       </VCardTitle>
     </VImg>
     <VList lines="two">

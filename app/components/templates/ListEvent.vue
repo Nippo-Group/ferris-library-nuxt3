@@ -28,7 +28,7 @@ defineProps<{
           variant="flat"
         >
           <VCardText class="text-center pb-0">
-            <div class="text-h6">
+            <div class="text-title-medium">
               <VIcon
                 :icon="iconMap['calendarMultiselect']"
                 start
@@ -60,7 +60,7 @@ defineProps<{
           variant="flat"
         >
           <VCardText class="text-center">
-            <p class="text-h6 mb-0">
+            <p class="text-title-medium mb-0">
               緑園本館
             </p>
             <ul class="events">
@@ -87,7 +87,7 @@ defineProps<{
           variant="flat"
         >
           <VCardText class="text-center">
-            <p class="text-h6 mb-0">
+            <p class="text-title-medium mb-0">
               山手分室
             </p>
             <ul class="events">

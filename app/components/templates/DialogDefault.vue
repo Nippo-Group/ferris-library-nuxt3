@@ -21,7 +21,7 @@ const { visible, show, dismiss } = useVisible()
       max-width="600"
     >
       <VCard>
-        <VCardTitle class="mt-8 text-h5">
+        <VCardTitle>
           {{ title }}
         </VCardTitle>
         <VCardText class="card-text">
