@@ -62,7 +62,9 @@ const { selected } = useSelected<Categories>()
               <p class="mb-2">
                 「就職」「キャリア」「職業」「業種」「企業」「仕事」「就活」などのキーワードで検索してみましょう。
               </p>
-              <PartsBtnMyLibrary />
+              <div class="mt-4 mb-4">
+                <PartsBtnMyLibrary />
+              </div>
               <VTimeline
                 density="compact"
                 side="end"

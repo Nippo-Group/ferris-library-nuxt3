@@ -39,12 +39,6 @@ const rules = ref({
 </script>
 
 <template>
-  <div class="text-center text-md-left text-h5 mb-2 text-grey-darken-2">
-    <VIcon
-      :icon="getIcon('shelves')"
-      start
-    /> {{ contents.title }}
-  </div>
   <VCard>
     <VTabs
       v-model="tab"

@@ -1,5 +1,5 @@
 <template>
-  <h2 class="text-h5 pt-8 mb-4">
+  <h2 class="text-title-large">
     <slot />
   </h2>
 </template>

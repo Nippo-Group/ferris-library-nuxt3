@@ -45,12 +45,11 @@ const { visible, inversion } = useVisible()
             v-for="(content, index) in props.contents"
             :key="'content-' + index"
           >
-            <div
+            <parts-title-lv3
               v-show="content.subtitle"
-              class="text-h6 mt-4"
             >
               {{ content.subtitle }}
-            </div>
+            </parts-title-lv3>
             <p v-show="content.text">
               {{ content.text }}
             </p>

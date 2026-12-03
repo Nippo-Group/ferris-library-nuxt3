@@ -1,5 +1,5 @@
 <template>
-  <h1 class="v-heading text-h5 text-sm-h4 page-title pt-8 mb-4">
+  <h1 class="v-heading text-headline-large page-title">
     <slot />
   </h1>
 </template>

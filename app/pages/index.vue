@@ -26,13 +26,13 @@ const { newsList } = useNews({ limit: 6, orders: '-date' })
         cols="12"
         tag="section"
       >
-        <div class="text-center text-md-left text-h5 mb-2 text-grey-darken-2">
+        <PartsTitleLv2Index>
           <VIcon
             :icon="iconMap['tap']"
             start
           />
           Pick Out
-        </div>
+        </PartsTitleLv2Index>
         <VSlideGroup
           multiple
           show-arrows
@@ -74,13 +74,13 @@ const { newsList } = useNews({ limit: 6, orders: '-date' })
         lg="6"
         tag="section"
       >
-        <div class="text-center text-md-left text-h5 mb-2 text-grey-darken-2">
+        <PartsTitleLv2Index>
           <VIcon
             :icon="iconMap['newspaper']"
             start
           />
           News
-        </div>
+        </PartsTitleLv2Index>
         <templates-list-news :contents-list="newsList" />
         <div class="text-center mt-5">
           <PartsBtnInside
@@ -94,6 +94,12 @@ const { newsList } = useNews({ limit: 6, orders: '-date' })
         lg="6"
         tag="section"
       >
+        <PartsTitleLv2Index>
+          <VIcon
+            :icon="iconMap['shelves']"
+            start
+          />  OPAC 蔵書検索
+        </PartsTitleLv2Index>
         <SectionsSearchOpac />
       </VCol>
     </VRow>

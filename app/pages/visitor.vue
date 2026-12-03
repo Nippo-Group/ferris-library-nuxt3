@@ -39,7 +39,9 @@ const { selected } = useSelected<Items>()
             v-if="selected == content.name"
             transition="scroll-x-transition"
           >
-            <VCardTitle>{{ content.name }}</VCardTitle>
+            <VCardTitle tag="h2">
+              {{ content.name }}
+            </VCardTitle>
             <VCardText>
               <ContainersStack direction="col">
                 <VAlert
@@ -50,12 +52,11 @@ const { selected } = useSelected<Items>()
                   prominent
                   :border="false"
                 >
-                  <div
+                  <parts-title-lv3
                     v-if="service.title"
-                    class="text-h6"
                   >
                     {{ service.title }}
-                  </div>
+                  </parts-title-lv3>
                   <PartsHtmlTextArea
                     v-if="service.notes"
                     :data="service.notes"

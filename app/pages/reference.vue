@@ -38,7 +38,7 @@ useSeoMeta({
             <ContainersStack>
               <TemplatesDialogDefault title="所蔵調査">
                 <template #contents>
-                  <div class="text-h6">
+                  <div class="font-weight-bold">
                     サービス内容
                   </div>
                   <ul>
@@ -55,7 +55,7 @@ useSeoMeta({
 
               <TemplatesDialogDefault title="文献複写">
                 <template #contents>
-                  <div class="text-h6">
+                  <div class="font-weight-bold">
                     サービス内容
                   </div>
                   <ul>
@@ -64,11 +64,11 @@ useSeoMeta({
                       資料名、掲載巻号（雑誌）、ページなどの情報を申込用紙にご記入の上、レファレンスカウンターにお申し込みください。オンラインでMyLibrary > ILL依頼状況 からも申し込みができます。
                     </li>
                   </ul>
-                  <div class="text-h6 pt-6">
+                  <div class="font-weight-bold pt-6">
                     所要期間
                   </div>
                   <p>4日～</p>
-                  <div class="text-h6 pt-6">
+                  <div class="font-weight-bold pt-6">
                     費用
                   </div>
                   <p>コピー代金・送料・手数料等</p>
@@ -80,7 +80,7 @@ useSeoMeta({
 
               <TemplatesDialogDefault title="現物貸借">
                 <template #contents>
-                  <div class="text-h6 pt-6">
+                  <div class="font-weight-bold pt-6">
                     サービス内容
                   </div>
                   <ul>
@@ -100,11 +100,11 @@ useSeoMeta({
                       所蔵館の規定や資料の劣化等により取り寄せができない場合もあります。
                     </li>
                   </ul>
-                  <div class="text-h6 pt-6">
+                  <div class="font-weight-bold pt-6">
                     所要期間
                   </div>
                   <p>4日～</p>
-                  <div class="text-h6 pt-6">
+                  <div class="font-weight-bold pt-6">
                     費用
                   </div>
                   <p>往復送料・手数料等</p>
@@ -138,7 +138,7 @@ useSeoMeta({
             <ContainersStack>
               <TemplatesDialogDefault title="大学図書館">
                 <template #contents>
-                  <div class="text-h6 pt-6">
+                  <div class="font-weight-bold pt-6">
                     注意事項
                   </div>
                   <p>
@@ -159,7 +159,7 @@ useSeoMeta({
 
               <TemplatesDialogDefault title="横浜市立図書館">
                 <template #contents>
-                  <div class="text-h6 pt-6">
+                  <div class="font-weight-bold pt-6">
                     注意事項
                   </div>
                   <p>
@@ -180,7 +180,7 @@ useSeoMeta({
 
               <TemplatesDialogDefault title="神奈川県立図書館">
                 <template #contents>
-                  <div class="text-h6 pt-6">
+                  <div class="font-weight-bold pt-6">
                     注意事項
                   </div>
                   <p>
@@ -198,7 +198,7 @@ useSeoMeta({
 
               <TemplatesDialogDefault title="国立国会図書館">
                 <template #contents>
-                  <div class="text-h6 pt-6">
+                  <div class="font-weight-bold pt-6">
                     注意事項
                   </div>
                   <p>
@@ -231,11 +231,11 @@ useSeoMeta({
             <ContainersStack>
               <TemplatesDialogDefault title="神奈川県内大学図書館共通閲覧証">
                 <template #contents>
-                  <div class="text-h6 pt-6">
+                  <div class="font-weight-bold pt-6">
                     対象館
                   </div>
                   <p>神奈川県図書館協会加盟の大学図書館</p>
-                  <div class="text-h6 pt-6">
+                  <div class="font-weight-bold pt-6">
                     対象者
                   </div>
                   <p>教員・院生・学部生</p>
