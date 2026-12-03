@@ -28,7 +28,7 @@ const lightboxShow = (index: number): void => {
 
 <template>
   <VContainer>
-    <VRow dense>
+    <VRow density="compact">
       <VCol
         v-for="(image, index) in images"
         :key="index"

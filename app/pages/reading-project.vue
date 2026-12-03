@@ -120,7 +120,7 @@ const { newsList } = useNews({
         <VCol cols="12">
           <templates-card-reading-project title="主な活動">
             <VContainer>
-              <VRow dense>
+              <VRow density="compact">
                 <VCol
                   cols="12"
                   md="7"
@@ -302,7 +302,7 @@ const { newsList } = useNews({
         <VCol cols="12">
           <templates-card-reading-project title="図書館紹介動画">
             <VContainer>
-              <VRow dense>
+              <VRow density="compact">
                 <VCol
                   v-for="(item, index) in movies"
                   :key="`video-${index}`"

@@ -19,7 +19,7 @@ useSeoMeta({
         />
       </VCol>
     </VRow>
-    <VRow dense>
+    <VRow density="compact">
       <VCol
         cols="12"
         md="6"

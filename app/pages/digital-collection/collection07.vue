@@ -93,7 +93,7 @@ const images = computed(() => {
 
 <template>
   <VContainer>
-    <VRow dense>
+    <VRow density="compact">
       <VCol cols="12">
         <PartsNavBreadcrumbs
           :items="breadcrumbs"

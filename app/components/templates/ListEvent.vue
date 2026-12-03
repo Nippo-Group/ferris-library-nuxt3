@@ -15,7 +15,7 @@ defineProps<{
   <VContainer class="bg-grey-lighten-3">
     <VRow
       justify="center"
-      dense
+      density="compact"
     >
       <VCol
         cols="12"

@@ -27,7 +27,7 @@ const { visible, show, dismiss } = useVisible()
     <VRow>
       <VCol cols="12">
         <VToolbar
-          dense
+          density="compact"
           flat
         >
           <VTextField
@@ -55,7 +55,7 @@ const { visible, show, dismiss } = useVisible()
         >
           <VCard>
             <VCardText>
-              <VRow dense>
+              <VRow density="compact">
                 <VCol
                   cols="12"
                   sm="3"
@@ -99,7 +99,7 @@ const { visible, show, dismiss } = useVisible()
         </VDialog>
       </VCol>
     </VRow>
-    <VRow dense>
+    <VRow density="compact">
       <VCol
         cols="12"
       >

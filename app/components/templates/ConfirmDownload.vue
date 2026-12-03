@@ -8,7 +8,7 @@ const { visible, fileName, fileType, fileUrl, dismiss } = useConfirmDL()
 <template>
   <VSnackbar
     v-model="visible"
-    multi-line
+    min-height="68"
   >
     {{ fileType }}ファイルを開きますか？<br>
     {{ fileName }}

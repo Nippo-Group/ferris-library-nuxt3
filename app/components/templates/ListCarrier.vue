@@ -29,7 +29,7 @@ const props = defineProps<{
 </script>
 
 <template>
-  <VRow dense>
+  <VRow density="compact">
     <VCol
       v-for="(item, i) in props.items"
       :key="'item' + i"

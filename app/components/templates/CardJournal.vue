@@ -11,7 +11,7 @@ const { show } = useConfirmDL()
 <template>
   <VCard>
     <VContainer>
-      <VRow dense>
+      <VRow density="compact">
         <VCol
           cols="12"
           sm="4"
