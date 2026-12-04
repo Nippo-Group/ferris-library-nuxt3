@@ -37,7 +37,7 @@ const props = defineProps<State>()
           >
             {{ item.overseas ? "海外" : "国内" }}
           </VChip>
-          <span class="wrap-text">{{ item.name }}</span>
+          <span>{{ item.name }}</span>
           <VIcon
             :icon="iconMap['openInNew']"
             end
@@ -54,10 +54,3 @@ const props = defineProps<State>()
     </VCol>
   </VRow>
 </template>
-
-<style scoped>
-.wrap-text {
-  word-break: break-all;
-  white-space: normal;
-}
-</style>

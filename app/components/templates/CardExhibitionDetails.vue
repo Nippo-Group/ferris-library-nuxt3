@@ -31,7 +31,7 @@ defineExpose({
         gradient="to bottom, rgba(0,0,0,.2), rgba(0,0,0,.9)"
         cover
       >
-        <VCardTitle class="wrap-text">
+        <VCardTitle>
           <VChip
             v-if="category"
             color="primary"
@@ -70,10 +70,6 @@ defineExpose({
 </template>
 
 <style scoped>
-.wrap-text {
-  word-break: break-all;
-  white-space: normal;
-}
 .content-body {
   height: 1000px;
   max-height: 100%;

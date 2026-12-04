@@ -56,7 +56,7 @@ const { newsList } = useNews({ limit: 6, orders: '-date' })
                 class="align-end"
                 gradient="to bottom, rgba(255,255,255,.2), rgba(255,255,255,1)"
               >
-                <VCardTitle class="text-black wrap-text">
+                <VCardTitle class="text-black">
                   <PartsNewlineText :item="item.name" />
                 </VCardTitle>
               </VImg>
@@ -105,10 +105,3 @@ const { newsList } = useNews({ limit: 6, orders: '-date' })
     </VRow>
   </VContainer>
 </template>
-
-<style scoped>
-.wrap-text {
-  word-break: break-all;
-  white-space: normal;
-}
-</style>

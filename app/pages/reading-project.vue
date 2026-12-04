@@ -206,7 +206,7 @@ const { newsList } = useNews({
                   :href="media.url"
                   target="_blank"
                 >
-                  <VListItemTitle class="wrap-text">
+                  <VListItemTitle>
                     {{
                       media.title
                     }}
@@ -341,15 +341,3 @@ const { newsList } = useNews({
     </VContainer>
   </VSheet>
 </template>
-
-<style scoped>
-.page-title {
-  white-space: nowrap;
-  line-height: 1.2em;
-}
-
-.wrap-text {
-  word-break: break-all;
-  white-space: normal;
-}
-</style>

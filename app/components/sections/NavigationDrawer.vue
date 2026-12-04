@@ -75,10 +75,3 @@ const open = ref([])
     </VList>
   </VNavigationDrawer>
 </template>
-
-<style scoped>
-.wrap-text {
-  word-break: break-all;
-  white-space: normal;
-}
-</style>

@@ -27,7 +27,7 @@ defineProps<{
           cols="12"
           sm="4"
         >
-          <VCardTitle class="wrap-text">
+          <VCardTitle>
             {{ name }}
           </VCardTitle>
           <VCardText>
@@ -124,10 +124,3 @@ defineProps<{
     </VContainer>
   </VCard>
 </template>
-
-<style scoped>
-.wrap-text {
-  word-break: break-all;
-  white-space: normal;
-}
-</style>

@@ -45,14 +45,14 @@ useSeoMeta({
                   item.kind
                 }}
               </VCardSubtitle>
-              <VCardTitle class="mb-1 wrap-text pl-0">
+              <VCardTitle class="mb-1 pl-0">
                 {{
                   item.title
                 }}
               </VCardTitle>
               <VCardSubtitle
                 v-if="item.subtitle"
-                class="pl-0 wrap-text"
+                class="pl-0"
               >
                 {{
                   item.subtitle
@@ -90,10 +90,6 @@ useSeoMeta({
 </template>
 
 <style scoped>
-.wrap-text {
-  word-break: break-all;
-  white-space: normal;
-}
 .VCard--reveal {
   bottom: 0;
   opacity: 1 !important;

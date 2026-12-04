@@ -24,7 +24,7 @@ defineProps<{
         </VChip>
       </VCardText>
     </VImg>
-    <VCardTitle class="wrap-text">
+    <VCardTitle>
       {{ item.title }}
     </VCardTitle>
     <VCardSubtitle
@@ -37,10 +37,6 @@ defineProps<{
 </template>
 
 <style scoped>
-.wrap-text {
-  word-break: break-all;
-  white-space: normal;
-}
 .VCard:hover .eyecatch {
   transition: filter 0.4s ease-in-out;
   filter: grayscale(60%);

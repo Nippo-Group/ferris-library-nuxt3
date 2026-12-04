@@ -159,7 +159,7 @@ const images = computed(() => {
                 :prepend-avatar="item.avatar"
                 @click="gallery(item.group)"
               >
-                <VListItemTitle class="wrap-text">
+                <VListItemTitle>
                   {{ item.title }}
                   <sup>{{ item.notes }}</sup>
                 </VListItemTitle>
@@ -199,9 +199,5 @@ const images = computed(() => {
 }
 .notes span {
   margin-right: 1em;
-}
-.wrap-text {
-  word-break: break-all;
-  white-space: normal;
 }
 </style>

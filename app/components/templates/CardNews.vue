@@ -82,10 +82,6 @@ defineEmits(['dialogClose'])
   text-overflow: inherit;
   white-space: unset;
 }
-.wrap-text {
-  word-break: break-all;
-  white-space: normal;
-}
 .content-body {
   max-height: 80vh;
   overflow-y: scroll;

@@ -16,7 +16,7 @@ const { show } = useConfirmDL()
           cols="12"
           sm="4"
         >
-          <VCardTitle class="wrap-text">
+          <VCardTitle>
             {{ title }}
           </VCardTitle>
         </VCol>
@@ -75,10 +75,3 @@ const { show } = useConfirmDL()
     </VContainer>
   </VCard>
 </template>
-
-<style scoped>
-.wrap-text {
-  word-break: break-all;
-  white-space: normal;
-}
-</style>

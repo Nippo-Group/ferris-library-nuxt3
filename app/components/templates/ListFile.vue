@@ -50,7 +50,7 @@ const getIcon = (key: string) => {
             {{ item.date }}
           </VChip>
         </div>
-        <VListItemTitle class="wrap-text">
+        <VListItemTitle>
           {{ item.name }}
         </VListItemTitle>
         <VListItemSubtitle>{{ item.note }}</VListItemSubtitle>
@@ -63,7 +63,7 @@ const getIcon = (key: string) => {
       </VListItem>
 
       <VListItem v-else>
-        <VListItemTitle class="wrap-text">
+        <VListItemTitle>
           {{ item.name }}
         </VListItemTitle>
         <VListItemSubtitle>{{ item.note }}</VListItemSubtitle>
@@ -71,10 +71,3 @@ const getIcon = (key: string) => {
     </template>
   </VList>
 </template>
-
-<style scoped>
-.wrap-text {
-  word-break: break-all;
-  white-space: normal;
-}
-</style>

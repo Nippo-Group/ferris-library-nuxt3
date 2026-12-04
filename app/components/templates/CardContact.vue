@@ -78,7 +78,6 @@ const accessIcon = (type: string): string | undefined => {
         </VListItemSubtitle>
         <VListItemTitle
           v-if="props.address"
-          class="wrap-text"
         >
           {{
             props.address
@@ -105,7 +104,7 @@ const accessIcon = (type: string): string | undefined => {
         <VListItemSubtitle>
           {{ access.transportation }}
         </VListItemSubtitle>
-        <VListItemTitle class="wrap-text">
+        <VListItemTitle>
           {{
             access.root
           }}
@@ -114,10 +113,3 @@ const accessIcon = (type: string): string | undefined => {
     </VList>
   </VCard>
 </template>
-
-<style scoped>
-.wrap-text {
-  word-break: break-all;
-  white-space: normal;
-}
-</style>

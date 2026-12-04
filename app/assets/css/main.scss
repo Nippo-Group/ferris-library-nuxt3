@@ -2,3 +2,13 @@
 @use "default";
 @use "page-transition";
 @use "fullcalendar-vars.scss";
+
+// VCardコンポーネントのタイトルが長い場合に折り返すようにする
+.v-card-title {
+  white-space: normal;
+}
+
+// VListItemコンポーネントのタイトルが長い場合に折り返すようにする
+.v-list-item-title {
+  white-space: normal;
+}

@@ -27,7 +27,7 @@ const clickAction = (url?: string): void => {
     class="border-b-sm"
     @click="clickAction(contents.redirect)"
   >
-    <VListItemTitle class="wrap-text">
+    <VListItemTitle>
       <span
         v-show="scheduledPost"
         class="text-red-lighten-2"
@@ -55,10 +55,3 @@ const clickAction = (url?: string): void => {
     />
   </VDialog>
 </template>
-
-<style scoped>
-.wrap-text {
-  word-break: break-all;
-  white-space: normal;
-}
-</style>
